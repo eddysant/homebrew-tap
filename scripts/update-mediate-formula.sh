@@ -68,6 +68,9 @@ VERSION="${version}" TAG="${tag}" SHA256="${sha256}" ruby -e '
     abort "url stanza not found"
   contents.sub!(/sha256 "[0-9a-f]+"/, %(sha256 "#{ENV.fetch("SHA256")}")) or
     abort "sha256 stanza not found"
+  # A revision counts rebuilds of one version (e.g. a python@ bump), so a new
+  # version starts again without one; brew audit rejects a carried-over one.
+  contents.sub!(/^  revision \d+\n/, "")
   File.write(file, contents)
 ' "${formula_file}"
 

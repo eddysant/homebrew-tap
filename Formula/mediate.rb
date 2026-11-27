@@ -4,6 +4,7 @@ class Mediate < Formula
   url "https://github.com/eddysant/mediate/archive/refs/tags/v0.19.0.tar.gz"
   sha256 "c2f3345e00268c9418f7e6b0e7970d9d4af8760e5ddb354b8298af34c2e6f692"
   license "MIT"
+  revision 1
 
   depends_on "exiftool"
   depends_on "ffmpeg"
