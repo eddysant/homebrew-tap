@@ -8,12 +8,12 @@ class Mediate < Formula
   depends_on "exiftool"
   depends_on "ffmpeg"
   depends_on "jpeg-turbo"
-  depends_on "python@3.14"
+  depends_on "python@3.15"
   depends_on "webp"
 
   def install
     libexec.install "mediate"
-    python = formula_opt_bin("python@3.14")/"python3.14"
+    python = formula_opt_bin("python@3.15")/"python3.15"
     (bin/"mediate").write <<~SH
       #!/bin/bash
       PYTHONPATH="#{libexec}" exec "#{python}" -m mediate "$@"
