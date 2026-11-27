@@ -14,7 +14,7 @@ jobs:
   update:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Update the formula from the latest GitHub Release
         env:
           # The built-in token is enough: this workflow reads a public release and

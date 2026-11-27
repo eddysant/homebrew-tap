@@ -1,0 +1,13 @@
+# The workflows here are the only pinned versions in the tap; formula and
+# cask versions are bumped by the workflows themselves.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "CI"
