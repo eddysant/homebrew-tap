@@ -10,9 +10,15 @@ permissions:
 
 jobs:
   update:
-    runs-on: macos-latest
+    # Linux, not macOS: nothing here needs a Mac (curl, jq, shasum, ruby, and
+    # `brew style`, which is RuboCop), and macOS runners have twice sat in the
+    # queue for the full 15 minutes and been cancelled without running.
+    # Homebrew is preinstalled on ubuntu-latest but not on the PATH.
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Put Homebrew on the PATH
+        run: echo "/home/linuxbrew/.linuxbrew/bin" >> "$GITHUB_PATH"
       - name: Update Cask from the latest GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
