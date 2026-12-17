@@ -1,6 +1,6 @@
 cask "photo-slap" do
-  version "1.21.4"
-  sha256 "40a3f955bcc91d25bd7926fe8469fd61cb0e6c28fe13479e0befea8580a62bd8"
+  version "1.21.5"
+  sha256 "0a7e5b6a5964f6741cde297e0f2fb03f2e405a9dd3e516d613a2b7267f732110"
 
   url "https://github.com/eddysant/photo-slap-modern/releases/download/v#{version}/photo-slap-Mac-#{version}-Installer.dmg"
   name "photo-slap"
