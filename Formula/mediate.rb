@@ -1,8 +1,8 @@
 class Mediate < Formula
   desc "Standardize photos and videos with strict validation before trashing originals"
   homepage "https://github.com/eddysant/mediate"
-  url "https://github.com/eddysant/mediate/archive/refs/tags/v0.24.0.tar.gz"
-  sha256 "c9cf368bf584d2d4994915fcd6ca90ac33af3b540d3c9362757827592d67ce82"
+  url "https://github.com/eddysant/mediate/archive/refs/tags/v0.25.0.tar.gz"
+  sha256 "9f131a501d2fadacc4f2abb2c61a8978710ecc0f9987e5f1dd8f4dc43705c6df"
   license "MIT"
 
   depends_on "exiftool"
