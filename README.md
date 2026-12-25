@@ -40,8 +40,8 @@ xattr -dr com.apple.quarantine /Applications/siftr.app
 
 ## Updates
 
-Three scheduled workflows watch GitHub Releases daily and commit new versions
-and verified checksums to this tap, staggered so they do not race each other
+Three scheduled workflows watch GitHub Releases (photo-slap hourly, the others
+daily) and commit new versions and verified checksums to this tap, staggered so they do not race each other
 pushing here: [siftr](.github/workflows/update-siftr-cask.yml) (cask and formula
 together, since the app and engine ship as one release),
 [mediate](.github/workflows/update-mediate-formula.yml), and

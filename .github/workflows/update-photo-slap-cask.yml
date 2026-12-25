@@ -2,7 +2,10 @@ name: Update photo-slap Cask
 
 on:
   schedule:
-    - cron: "27 6 * * *"
+    # Hourly, because photo-slap releases itself from its main branch and a
+    # release should not then wait a day here. GitHub often starts these late.
+    # Nothing is downloaded unless there is a new version.
+    - cron: "27 * * * *"
   workflow_dispatch:
 
 permissions:
