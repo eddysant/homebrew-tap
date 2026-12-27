@@ -3,15 +3,30 @@
 Homebrew formulae and casks for [Eddy Sant](https://github.com/eddysant)'s tools.
 
 ```sh
-brew install --cask eddysant/tap/siftr
-brew install eddysant/tap/mediate
-brew install --cask eddysant/tap/photo-slap
+brew tap eddysant/tap
+brew trust eddysant/tap
 ```
 
-After tapping once with `brew tap eddysant/tap`, the shorter names also work:
+Then install what you want:
 
 ```sh
 brew install --cask siftr
+brew install mediate
+brew install --cask photo-slap
+```
+
+Since version 6, Homebrew loads nothing from a third-party tap until you trust
+it. To trust single packages instead of the whole tap, install them by their
+full name, which trusts just that one. siftr needs one more line, because the
+app also installs its engine from here:
+
+```sh
+brew install eddysant/tap/mediate
+brew install --cask eddysant/tap/photo-slap
+
+brew tap eddysant/tap
+brew trust --formula eddysant/tap/siftr
+brew install --cask eddysant/tap/siftr
 ```
 
 | Package | Description |
